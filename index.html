@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Калькулятор</title>
+    <meta
+      name="description"
+      content="Простой калькулятор с процентами и памятью: арифметика, клавиатура, адаптив под телефон."
+    />
+    <meta name="theme-color" content="#0f1115" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Калькулятор" />
+    <meta
+      property="og:description"
+      content="Простой калькулятор с процентами и памятью: арифметика, клавиатура, адаптив под телефон."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-label="Калькулятор">
+      <section class="screen">
+        <span
+          class="memory-badge"
+          id="memory-indicator"
+          data-testid="memory-indicator"
+          aria-label="В памяти есть число"
+          aria-hidden="true"
+          >M</span
+        >
+        <div class="expression" id="expression" data-testid="expression"></div>
+        <output
+          class="display"
+          id="display"
+          data-testid="display"
+          data-value="0"
+          aria-live="polite"
+          >0</output
+        >
+      </section>
+
+      <section class="keys" id="keys">
+        <button class="key key--memory" data-key="MC" aria-label="Очистить память">MC</button>
+        <button class="key key--memory" data-key="MR" aria-label="Вызвать из памяти">MR</button>
+        <button class="key key--memory" data-key="M-" aria-label="Вычесть из памяти">M−</button>
+        <button class="key key--memory" data-key="M+" aria-label="Добавить в память">M+</button>
+
+        <button class="key key--action" data-key="C" aria-label="Очистить всё">C</button>
+        <button class="key key--action" data-key="back" aria-label="Удалить последний символ">⌫</button>
+        <button class="key key--action" data-key="%" aria-label="Процент">%</button>
+        <button class="key key--operator" data-key="/" aria-label="Разделить">÷</button>
+
+        <button class="key" data-key="7">7</button>
+        <button class="key" data-key="8">8</button>
+        <button class="key" data-key="9">9</button>
+        <button class="key key--operator" data-key="*" aria-label="Умножить">×</button>
+
+        <button class="key" data-key="4">4</button>
+        <button class="key" data-key="5">5</button>
+        <button class="key" data-key="6">6</button>
+        <button class="key key--operator" data-key="-" aria-label="Вычесть">−</button>
+
+        <button class="key" data-key="1">1</button>
+        <button class="key" data-key="2">2</button>
+        <button class="key" data-key="3">3</button>
+        <button class="key key--operator" data-key="+" aria-label="Сложить">+</button>
+
+        <button class="key key--action" data-key="neg" aria-label="Сменить знак">±</button>
+        <button class="key" data-key="0">0</button>
+        <button class="key" data-key="." aria-label="Десятичная точка">,</button>
+        <button class="key key--equals" data-key="=" aria-label="Равно">=</button>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

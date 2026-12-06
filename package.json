@@ -1,0 +1,18 @@
+{
+  "name": "web-calculator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Калькулятор на чистом HTML/CSS/JS с тестами на Playwright",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.0"
+  }
+}
