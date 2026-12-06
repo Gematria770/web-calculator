@@ -1,5 +1,12 @@
 # Публикация калькулятора
 
+**Статус: опубликовано.**
+Сайт — <https://gematria770.github.io/web-calculator/>,
+репозиторий — <https://github.com/Gematria770/web-calculator>.
+Деплой автоматический: `git push` → тесты → публикация (workflow `.github/workflows/deploy.yml`).
+
+Ниже — инструкция на случай переезда или публикации с нуля.
+
 Статика без бэкенда, поэтому подойдёт любой бесплатный хостинг статических сайтов.
 Всё, что нужно сайту, собирается в `dist/` командой `npm run build` — там только
 `index.html`, `style.css`, `app.js` и `favicon.svg`.

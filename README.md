@@ -3,6 +3,9 @@
 Учебный веб-калькулятор на чистом HTML/CSS/JS без сборщика, плюс автотесты на Playwright.
 Три файла фронтенда открываются в браузере напрямую, а тесты гоняются через `npm test`.
 
+**Живая версия:** <https://gematria770.github.io/web-calculator/>
+**Репозиторий:** <https://github.com/Gematria770/web-calculator>
+
 ![Внешний вид калькулятора](docs/preview.png)
 
 ## Быстрый старт
